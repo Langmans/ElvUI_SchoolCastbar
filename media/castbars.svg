@@ -1,0 +1,212 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 560" width="880" height="560" font-family="Verdana, Segoe UI, Arial, sans-serif" font-size="12">
+  <title>ElvUI cast bars without and with School Castbar: Fireball, Frostbolt, Shadow Bolt, Healing Touch, Smite, Arcane Missiles, Frostfire Bolt, Shadow Flame, an interrupted cast and one that cannot be interrupted</title>
+  <defs>
+    <!-- A spell of several schools: the gradient spans the whole bar and shows only where it has filled. -->
+    <linearGradient id="frostfire" gradientUnits="userSpaceOnUse" x1="27" y1="0" x2="409" y2="0">
+      <stop offset="0" stop-color="#ff8000"/>
+      <stop offset="1" stop-color="#66ccff"/>
+    </linearGradient>
+    <linearGradient id="shadowflame" gradientUnits="userSpaceOnUse" x1="27" y1="0" x2="409" y2="0">
+      <stop offset="0" stop-color="#ff8000"/>
+      <stop offset="1" stop-color="#9966e6"/>
+    </linearGradient>
+    <linearGradient id="frostfireIcon" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#b35a00"/>
+      <stop offset="1" stop-color="#2f7fb3"/>
+    </linearGradient>
+    <linearGradient id="shadowflameIcon" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#b35a00"/>
+      <stop offset="1" stop-color="#5a3d99"/>
+    </linearGradient>
+    <style>
+      .frame { fill: #0d0d0d; stroke: #000000; stroke-width: 1; }
+      .icon { stroke: #000000; stroke-width: 1; }
+      .name { fill: #ffffff; paint-order: stroke; stroke: #000000; stroke-width: 2.5; }
+      .time { fill: #ffffff; text-anchor: end; paint-order: stroke; stroke: #000000; stroke-width: 2.5; }
+      .col { fill: #d8d8e0; font-size: 14px; font-weight: bold; }
+      .label { fill: #8a8fa3; font-size: 11px; }
+      .note { fill: #8a8fa3; font-size: 11px; }
+      .swatch { stroke: #000000; stroke-width: 1; }
+      .school { fill: #d8d8e0; font-size: 11px; }
+    </style>
+  </defs>
+  <rect width="880" height="560" rx="12" fill="#1b1d26"/>
+
+  <text class="col" x="20" y="36">ElvUI on its own</text>
+  <text class="col" x="450" y="36">With School Castbar</text>
+
+  <!-- Each row: the same cast on the left (ElvUI's colour) and the right (the school's).
+       Icon 22x22 at 0,0; bar frame from x 26, 384 wide; the fill inside is at most 382 wide. -->
+
+  <!-- Fireball: Fire -->
+  <g transform="translate(20,56)">
+    <rect class="icon" width="22" height="22" fill="#b35a00"/>
+    <rect class="frame" x="26" width="384" height="22"/>
+    <rect x="27" y="1" width="382" height="20" fill="#666666" fill-opacity="0.25"/>
+    <rect x="27" y="1" width="275" height="20" fill="#666666"/>
+    <text class="name" x="31" y="15">Fireball</text><text class="time" x="405" y="15">1.0</text>
+  </g>
+  <g transform="translate(450,56)">
+    <rect class="icon" width="22" height="22" fill="#b35a00"/>
+    <rect class="frame" x="26" width="384" height="22"/>
+    <rect x="27" y="1" width="382" height="20" fill="#ff8000" fill-opacity="0.25"/>
+    <rect x="27" y="1" width="275" height="20" fill="#ff8000"/>
+    <text class="name" x="31" y="15">Fireball</text><text class="time" x="405" y="15">1.0</text>
+  </g>
+
+  <!-- Frostbolt: Frost -->
+  <g transform="translate(20,94)">
+    <rect class="icon" width="22" height="22" fill="#2f7fb3"/>
+    <rect class="frame" x="26" width="384" height="22"/>
+    <rect x="27" y="1" width="382" height="20" fill="#666666" fill-opacity="0.25"/>
+    <rect x="27" y="1" width="172" height="20" fill="#666666"/>
+    <text class="name" x="31" y="15">Frostbolt</text><text class="time" x="405" y="15">1.6</text>
+  </g>
+  <g transform="translate(450,94)">
+    <rect class="icon" width="22" height="22" fill="#2f7fb3"/>
+    <rect class="frame" x="26" width="384" height="22"/>
+    <rect x="27" y="1" width="382" height="20" fill="#66ccff" fill-opacity="0.25"/>
+    <rect x="27" y="1" width="172" height="20" fill="#66ccff"/>
+    <text class="name" x="31" y="15">Frostbolt</text><text class="time" x="405" y="15">1.6</text>
+  </g>
+
+  <!-- Shadow Bolt: Shadow -->
+  <g transform="translate(20,132)">
+    <rect class="icon" width="22" height="22" fill="#5a3d99"/>
+    <rect class="frame" x="26" width="384" height="22"/>
+    <rect x="27" y="1" width="382" height="20" fill="#666666" fill-opacity="0.25"/>
+    <rect x="27" y="1" width="344" height="20" fill="#666666"/>
+    <text class="name" x="31" y="15">Shadow Bolt</text><text class="time" x="405" y="15">0.3</text>
+  </g>
+  <g transform="translate(450,132)">
+    <rect class="icon" width="22" height="22" fill="#5a3d99"/>
+    <rect class="frame" x="26" width="384" height="22"/>
+    <rect x="27" y="1" width="382" height="20" fill="#9966e6" fill-opacity="0.25"/>
+    <rect x="27" y="1" width="344" height="20" fill="#9966e6"/>
+    <text class="name" x="31" y="15">Shadow Bolt</text><text class="time" x="405" y="15">0.3</text>
+  </g>
+
+  <!-- Healing Touch: Nature -->
+  <g transform="translate(20,170)">
+    <rect class="icon" width="22" height="22" fill="#3a8a3a"/>
+    <rect class="frame" x="26" width="384" height="22"/>
+    <rect x="27" y="1" width="382" height="20" fill="#666666" fill-opacity="0.25"/>
+    <rect x="27" y="1" width="115" height="20" fill="#666666"/>
+    <text class="name" x="31" y="15">Healing Touch</text><text class="time" x="405" y="15">2.4</text>
+  </g>
+  <g transform="translate(450,170)">
+    <rect class="icon" width="22" height="22" fill="#3a8a3a"/>
+    <rect class="frame" x="26" width="384" height="22"/>
+    <rect x="27" y="1" width="382" height="20" fill="#4dd94d" fill-opacity="0.25"/>
+    <rect x="27" y="1" width="115" height="20" fill="#4dd94d"/>
+    <text class="name" x="31" y="15">Healing Touch</text><text class="time" x="405" y="15">2.4</text>
+  </g>
+
+  <!-- Smite: Holy -->
+  <g transform="translate(20,208)">
+    <rect class="icon" width="22" height="22" fill="#b3a050"/>
+    <rect class="frame" x="26" width="384" height="22"/>
+    <rect x="27" y="1" width="382" height="20" fill="#666666" fill-opacity="0.25"/>
+    <rect x="27" y="1" width="229" height="20" fill="#666666"/>
+    <text class="name" x="31" y="15">Smite</text><text class="time" x="405" y="15">1.0</text>
+  </g>
+  <g transform="translate(450,208)">
+    <rect class="icon" width="22" height="22" fill="#b3a050"/>
+    <rect class="frame" x="26" width="384" height="22"/>
+    <rect x="27" y="1" width="382" height="20" fill="#ffe680" fill-opacity="0.25"/>
+    <rect x="27" y="1" width="229" height="20" fill="#ffe680"/>
+    <text class="name" x="31" y="15">Smite</text><text class="time" x="405" y="15">1.0</text>
+  </g>
+
+  <!-- Arcane Missiles: Arcane, a channel -->
+  <g transform="translate(20,246)">
+    <rect class="icon" width="22" height="22" fill="#b350b3"/>
+    <rect class="frame" x="26" width="384" height="22"/>
+    <rect x="27" y="1" width="382" height="20" fill="#666666" fill-opacity="0.25"/>
+    <rect x="27" y="1" width="210" height="20" fill="#666666"/>
+    <text class="name" x="31" y="15">Arcane Missiles</text><text class="time" x="405" y="15">2.7</text>
+  </g>
+  <g transform="translate(450,246)">
+    <rect class="icon" width="22" height="22" fill="#b350b3"/>
+    <rect class="frame" x="26" width="384" height="22"/>
+    <rect x="27" y="1" width="382" height="20" fill="#ff80ff" fill-opacity="0.25"/>
+    <rect x="27" y="1" width="210" height="20" fill="#ff80ff"/>
+    <text class="name" x="31" y="15">Arcane Missiles</text><text class="time" x="405" y="15">2.7</text>
+  </g>
+
+  <!-- Frostfire Bolt: Fire and Frost -->
+  <g transform="translate(20,284)">
+    <rect class="icon" width="22" height="22" fill="url(#frostfireIcon)"/>
+    <rect class="frame" x="26" width="384" height="22"/>
+    <rect x="27" y="1" width="382" height="20" fill="#666666" fill-opacity="0.25"/>
+    <rect x="27" y="1" width="191" height="20" fill="#666666"/>
+    <text class="name" x="31" y="15">Frostfire Bolt</text><text class="time" x="405" y="15">1.5</text>
+  </g>
+  <g transform="translate(450,284)">
+    <rect class="icon" width="22" height="22" fill="url(#frostfireIcon)"/>
+    <rect class="frame" x="26" width="384" height="22"/>
+    <rect x="27" y="1" width="191" height="20" fill="url(#frostfire)"/>
+    <text class="name" x="31" y="15">Frostfire Bolt</text><text class="time" x="405" y="15">1.5</text>
+  </g>
+
+  <!-- Shadow Flame: Fire and Shadow, on a boss's bar -->
+  <g transform="translate(20,322)">
+    <rect class="icon" width="22" height="22" fill="url(#shadowflameIcon)"/>
+    <rect class="frame" x="26" width="384" height="22"/>
+    <rect x="27" y="1" width="382" height="20" fill="#666666" fill-opacity="0.25"/>
+    <rect x="27" y="1" width="306" height="20" fill="#666666"/>
+    <text class="name" x="31" y="15">Shadow Flame</text><text class="time" x="405" y="15">0.4</text>
+  </g>
+  <g transform="translate(450,322)">
+    <rect class="icon" width="22" height="22" fill="url(#shadowflameIcon)"/>
+    <rect class="frame" x="26" width="384" height="22"/>
+    <rect x="27" y="1" width="306" height="20" fill="url(#shadowflame)"/>
+    <text class="name" x="31" y="15">Shadow Flame</text><text class="time" x="405" y="15">0.4</text>
+  </g>
+
+  <text class="label" x="20" y="374">ElvUI's own colours stay:</text>
+
+  <!-- An interrupted Fireball: ElvUI's interrupted colour on both sides -->
+  <g transform="translate(20,384)">
+    <rect class="icon" width="22" height="22" fill="#b35a00"/>
+    <rect class="frame" x="26" width="384" height="22"/>
+    <rect x="27" y="1" width="382" height="20" fill="#333333"/>
+    <text class="name" x="31" y="15">Interrupted</text>
+  </g>
+  <g transform="translate(450,384)">
+    <rect class="icon" width="22" height="22" fill="#b35a00"/>
+    <rect class="frame" x="26" width="384" height="22"/>
+    <rect x="27" y="1" width="382" height="20" fill="#333333"/>
+    <text class="name" x="31" y="15">Interrupted</text>
+  </g>
+
+  <!-- Dominate Mind, which cannot be interrupted: ElvUI's colour for that on both sides -->
+  <g transform="translate(20,422)">
+    <rect class="icon" width="22" height="22" fill="#5a3d99"/>
+    <rect class="frame" x="26" width="384" height="22"/>
+    <rect x="27" y="1" width="382" height="20" fill="#c74040" fill-opacity="0.25"/>
+    <rect x="27" y="1" width="153" height="20" fill="#c74040"/>
+    <text class="name" x="31" y="15">Dominate Mind</text><text class="time" x="405" y="15">1.2</text>
+  </g>
+  <g transform="translate(450,422)">
+    <rect class="icon" width="22" height="22" fill="#5a3d99"/>
+    <rect class="frame" x="26" width="384" height="22"/>
+    <rect x="27" y="1" width="382" height="20" fill="#c74040" fill-opacity="0.25"/>
+    <rect x="27" y="1" width="153" height="20" fill="#c74040"/>
+    <text class="name" x="31" y="15">Dominate Mind</text><text class="time" x="405" y="15">1.2</text>
+  </g>
+
+  <text class="note" x="20" y="474">Frostfire Bolt and Shadow Flame are of two schools: the colours run across the whole bar and show where it has filled.</text>
+  <text class="note" x="20" y="490">An interrupted cast, or one that cannot be interrupted, keeps ElvUI's colour.</text>
+
+  <!-- The default colour per school, as on the plugin's Colours tab -->
+  <g transform="translate(20,516)">
+    <rect class="swatch" x="0" width="14" height="14" fill="#c79c6e"/><text class="school" x="20" y="11">Physical</text>
+    <rect class="swatch" x="100" width="14" height="14" fill="#ffe680"/><text class="school" x="120" y="11">Holy</text>
+    <rect class="swatch" x="200" width="14" height="14" fill="#ff8000"/><text class="school" x="220" y="11">Fire</text>
+    <rect class="swatch" x="300" width="14" height="14" fill="#4dd94d"/><text class="school" x="320" y="11">Nature</text>
+    <rect class="swatch" x="400" width="14" height="14" fill="#66ccff"/><text class="school" x="420" y="11">Frost</text>
+    <rect class="swatch" x="500" width="14" height="14" fill="#9966e6"/><text class="school" x="520" y="11">Shadow</text>
+    <rect class="swatch" x="600" width="14" height="14" fill="#ff80ff"/><text class="school" x="620" y="11">Arcane</text>
+  </g>
+</svg>

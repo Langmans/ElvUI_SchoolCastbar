@@ -5,6 +5,8 @@ orange, Frost icy blue, Shadow purple, and so on. A spell of several schools, li
 Frostfire Bolt or Shadowflame, fades from one school's colour to the next across
 the bar.
 
+![ElvUI's cast bars on their own, all grey, and with School Castbar: Fireball orange, Frostbolt blue, Shadow Bolt purple and so on; Frostfire Bolt and Shadow Flame fade from one school's colour to the next; an interrupted cast and one that cannot be interrupted keep ElvUI's colour.](media/castbars.svg)
+
 - **The cast bars of the player, the target, the focus, the pet** (a warlock's
   Imp casting Firebolt in Fire's colour), **the bosses and the arena opponents**,
   each to be switched off; **the party's** too, off at first. ElvUI's raid frames
