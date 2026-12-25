@@ -31,6 +31,10 @@ It loads on every client ElvUI runs on: Classic Era (with Hardcore and Season of
 Discovery), Burning Crusade Classic Anniversary, Wrath Classic, Mists of Pandaria
 Classic, retail and WoW: Forever.
 
+## Options
+
+![The options of School Castbar: Player; Target; Focus; Pet; Boss; Arena; Party; Gradient; Read the description; Send to OAP Debug; Physical; Holy; and more](media/options.svg)
+
 ## Where the school comes from
 
 No call in the game returns a spell's school. The plugin tries, in this order:

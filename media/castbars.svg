@@ -1,5 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 560" width="880" height="560" font-family="Verdana, Segoe UI, Arial, sans-serif" font-size="12">
   <title>ElvUI cast bars without and with School Castbar: Fireball, Frostbolt, Shadow Bolt, Healing Touch, Smite, Arcane Missiles, Frostfire Bolt, Shadow Flame, an interrupted cast and one that cannot be interrupted</title>
+<defs><symbol id="wow-spell-fire-flamebolt" viewBox="0 0 48 48"><image width="48" height="48" href="data:image/webp;base64,UklGRpwDAABXRUJQVlA4IJADAACwEACdASosACwAPlEgi0QjoiEaqVwAOAUEtgBOmUI5h82/FX8mfkEpb9G/AGSh8JPPd6l9st5iP2e6iu8UegB5an7VfBt+7v7Ge2HgYW+M+F2XYLqlfhv+472Q9sKTK2z/OOv0Md48i5gZj4yuS5xufzpKJGdPYHEuNJAD5JlIaK0+KRX+4PkfwjwDS6yAAP7+4Z3tDeJmU71RRDnSXWbqpY6hyNUlViixL+0ZK78la3/7wP6jGyCwPmmH1iLhplUf/y5FY8XpHwZ8nJzPHUGFDqHCLHawbf4+tvJMB7yTzuaAZSzpAStn52zJk9XvyqJpUA2lWtqk3JVhe+4e81FoRZSIsGAujdZNl79/mMQKmJnF6eMdQ+zxKYLHUX7T1sf3KUPtGV/eWiH6LZHnuhbonFrUw/suY/DciIK99098vLiA0hmDEIlG7oqPKFz9z+9yF53LOefAUqQclWnsTAlltIu+xkl5Sr5vyII3aycZadVmeBjR7f57fHpMoCbITb+5fVcF5ay70hpXFSe143LXnqf6fZNIbUhsdmefXWp3weIxm5OGMoRO95Z9m9CdUMhvRL87V4X3EEEu8jePzmj7Mr/TuEGYH47EY5JrzhEyAYB3YFvsLbXtfn13UjoCjGnJ2l+nSVolT2QFcNyHi6q4AhqlalyyTuJdHDwwK3tgBguj2EyfMpN337IT4IYY7uA1LhZ9ZX0IX2SdfKS0RISC8GPs7YWKsf/eQ15sQml8fCmTyuPMxv4mgfx2bd2U2NA7e9FJbXtQU0A8liAmg2iRYmCfz13dqu9gHqUCGlu4yWrzqZutyJTJDqGh2OuOiw+y367Y2IWjbGPTz99/uJlv9AxkaB/Cay5gN0GKgDSzSleO1pOtn1HtR1SMlP9quzk37H0/78v3KKfyfmYE/EuugjMW+A3qnJEX3MPKGXxoFY0EL8OlUzfcLcPV7uZlJl56V6eQpEB/nuMmC1kXTy80lwuFUx1H7zJ4n82C/na78wZuew8WvUgHdpwNNRM0QC70A2k6NpfcUEyoKTgosOUl8u6yrPKLZVzuaOOuXwIwRTLusS1iad+QRIFf+N0yMboms+4M8kxZnygcdeYim7JKqz8+f/6MG7TWNONjxzEhSzVthDVMQo38ZcKROBQ5nwKLZ0kXTfhgsDN5r2NzaYnr/90zG2Qu/XZjwmurFP442ETqN/IIwfPfEJqFXawAAAA="/></symbol>
+<symbol id="wow-spell-frost-frostbolt02" viewBox="0 0 48 48"><image width="48" height="48" href="data:image/webp;base64,UklGRoICAABXRUJQVlA4IHYCAADwCwCdASosACwAPkkci0QioaEY7mYAKASEtgBYj7akUW4wx9uhdpe8tT5rkSZ28yT6NFW2ZnGGvzuIwXBbQXe9KNU0Hb2TZfO+prnznbiP+wt7HwYmPC5o7IxPCr7CXQ7Svkm2t/3UAAD+/rIYbDfV8T4h4PaLG21p3XHrokTlTwF6T59mjPtnFGmYnJbXPKJ3ImaIY+pF3kqTq1z/xEz8vCB2auP55djYM/+tV/1zaBernqxMrVHroLnTp0dJ+Qv1N5H92FedZL2xC594uqirV4YE1yrMB3wfjQDkd/7jWji6i+7P/fSe880fn+//MSooNmq5/yyHTETSsHouJ+9p7xXwFCa6YMU92J5Gk6Pj5YOt6EA754Rnta5LN3JqbOx1fQ0damC5/TtDpkFCnjv3DP3xrC3HBzRUFEny9mpVCXhLNm8msY6H6FQfKuPWOWUOcAd1uvvVw6lWBBq4d+peHNJmmOKU/og+i2u0jgvgQF7hgv9j9dddvLAQru+sCbC/L7ICIb38iYWVt0jV2ZDMIIPgATnPe5LUQLxtWtMHH0YgDep6ddiT4b+8gjdshbESub2p6eH1Gpk8wR9jOqDSitq3cQbi9uxphQ+2ZIrZzlua6HQO5ZR7r/GYPdSXVFw7kCFh76fsPnFqn0WrkWMpHMpkIWGKbKyOivVCMA0wQSDzd5Yf9JZifAq41y0hxZCSEgXF2cLi6yBCG89nKNsOtBmGNuPm4KeKsmQ8co0rSGn6t6pOtYKA+v7OVeXmQ/0BT/woCT+v0PaVHk9SbuW1wZQ4B/5habJrHQYVShqUfCtjuHLjFX7y38e7rt2HhJbVXIIAAAA="/></symbol>
+<symbol id="wow-spell-shadow-shadowbolt" viewBox="0 0 48 48"><image width="48" height="48" href="data:image/webp;base64,UklGRq4DAABXRUJQVlA4IKIDAACwEQCdASosACwAPkkYikQioaEarq1UKASEtgBOmVxky8W40jhAwU6yJyPipeYB6wPMB+u/6Qdhr0AP1L6yD9gPYA/YD0w/2Z+B39nv21+Af9j6xZxu+lz6T9K1L8zXx4/TfsEDpmeaIq1UmSDxJpq2rco/ROlzGBASwHZM7xShf0oushYIszM91y7lM+oUBrsEZeiUGcAA/v4o6hJaeajRqxbjuFDduC8g11qpFADLdjVgJU49P9e+sP9ayxgYRVQxF9oYq83uCy0XhbMbuv/9StFiC9jrciVIbqEmVvqry0XJPUUbCrQsNeTj6J+qq5FcvOeLSL91LdgeVMddNoa4bl0mhLp3bpb38icCktSnF/7Y0BUQahoIDvCf861OXp/6+jVRo3B+WSNzyxT7aVNFz+v+22AuVjncazgW95oXAAqSbgcBsASJgX8gWYov3SOb09wqymWViWmKLe4FruPXE0gXEVM1Nxwyz53YGUozHRaW2z5Az2dtk44Qet7Euaffe0jnfbJcABQ53L1oCTeBEMt/CCx789Vm2FoIEv2Lz4JrCac130Ev2JfvQit/pJY+ETVVT3bt9B76SWveFv28nAMeaJTOgmMMksKQqA6TjvpIQrJd/D/nd+sz1V88nA4fknmATVuFFHYrvxlhFK5xF+lpWf/hRKjoVhCnO67eMsGoBfqQZOte7Bvykg+Gvib/lSZN5FQ71qYB7wul/pFpUe2TTZ8+sfqWfxauW7tqk/ZKve8LTmYOsbCyr5q8hhPd5ntBmn+Jg9/hbnSGJHnkTEzz2XoLghXNO/OAOUUpi6uTiNZE309OopT+A12122hriiY3aJHrEdtZlt3ACoU7p2v3XFYPqjNfyaHY88CUldHStWhCxrNS3jnyPUFPr/SmK+xuqt2Am3QNGtC//7GbYPqM4dTzjhkhfIrN0oDNeHdAhu2UswrpH3Ev/I6BX0u/Tmdy0gz8MwXXBsfIlz97WBVorEidK9T0//C6DeDphsYp8RQt7ojzaWRTcJ/1V3Y1uOShkSAdI7Uiea7jIwWtyrgP3YP46/j4wNelaamws9TkTUCUASNCXPu0jC5jAYm1xzB4ctQg8z3x1mUP3wG4Z9TWf2+fXU0INjeaPqzV+gDj3frGeWYhEUo5fkduQ+4ybZOJVFcMZCdZ0F8ixE7LWpYZzZ4rVnqnJfzCeaUKK3I9/NhlqFdNEVaq1dzUsBTQjpoOH6ED131BAnbjKggAAAA="/></symbol>
+<symbol id="wow-spell-nature-healingtouch" viewBox="0 0 48 48"><image width="48" height="48" href="data:image/webp;base64,UklGRq4DAABXRUJQVlA4IKIDAAAQEQCdASosACwAPlEejEQjoaEXHAZkOAUEtgBOmVxb7828yKpvzv8C7yYba5v6INtbuL94p9ADy4fZOs4va/+A8GfEd67QCv03EV3yplfP59UnidCom2+Ozxzn/96oVRhyjQrZOuT3RGAgJc+Z6xdwSk4Z6mP4wPnMfaChw21jEplp1WUgqoWWPOrIJ3QcQPqAAP7/lscIVEu1qxUH/eTzn+THMRO38e7Cs08TKY6i+T+NwGy2oAI1JymgWQExsgTmmMCZglGcvMyOK/iPiamPP3OgZ6POb78gOiPnqUVh/X9/m6ZhiX/rq3fvv1uhzjjkhfrKLbNf435XBStP3rZCkX7SLZw/K8R37HCrDezKgpISpKq1NoXQMOWk9+cGNYl8aKjZ1zfauWr5UkUxqYdZCIKQccaYCFZT5rGgx0Q5XqisVrdfcR3q7rDVJy+3oXARNZlG1cRuMOxmpms1LM6g8nAfEdWniM9eMfWZVFny3Rgz0UioJNQ4XMRzwkstT7/liwq+kKv/cGrfkddKyKTmj8B4Pwi426BHhY3o9LvA76so0Kaw31VeFh89b91aUCK2EfuhgKH1Tunl53EIIqjv6gqebSaFh/RoPis3tLkzGDzlrzACbCIeJyI2gmnfu+qCPsD8PW6RPc5o/JGRJn0K1hPNXvefHR/7aak+AnLibIMW4X56XPSiwjevBhgu8DEkO4IgK3ByzRgmi8i0A+uAUlZvpLUEZqXIDtSLHJaJFWuqVblJZ+w3zLjXkyGjONJWdRdzGtEC7+8ePg4/Zbpv03HwK+fHeSKG+seLAOyU5bVqq7AfL32rOHCMhQxOcXEaJpJru9cedEvqKmRs+37PuF4c+8fLSCG/EHkncmu9eITSGO4St0rgW6yyRzokX1ofz/NRBUR5b6QGEDHrF/45L5/6Py2aSAMKCg6P3K6hNm0ndxIuhXnRidz8He4V66LYf8U3+Lo5gibjg58MV48J1F0cGNfwFqPWKE6neu7l3N1qj1n3/cdpFxMge/r/j/hQVgkWif+I51r+VeJ3z/SOp7FW5MraJw8jvUkcFfxOotprFaBCcr1SI+zODj3qhF+xpHX6XETocUGjp8MOkcMeDSqrCRFQnBfddA99N0qM1cieSqJ/jwZFd5QB730pl9XExTLq9yyMuYS5uYgeYCJvyG75n+2/IJB2UQDbUzmg55tcuOleGFqCP1jyU7Gw7aQjAEj3f2FL4yVDzrjDt6AAAAA="/></symbol>
+<symbol id="wow-spell-holy-holysmite" viewBox="0 0 48 48"><image width="48" height="48" href="data:image/webp;base64,UklGRsoCAABXRUJQVlA4IL4CAAAwDwCdASosACwAPkkejEQioaGY6zb8KASEtgBOmUI4G9R/Ir2BKv/OvwrvJhNYSu3A8y/nAeg/za+pV9CXyzPZE/aj9kvaNisdSG/nMTqZHwXO7WHMJAxqU0YjmGZXUbK8GJ8vvne9EcTc6mdb0SmogteYPLXt/MHv6qqg8CHpKAAAAP7+np9WkfbRfSE9deb0x/Y/hTuu+BLfUNSmExXgYGM4qaP/ylGXry0zUs6r4MNY1rnuDZpwYvpc0oVmpo7zJHcrvvWeWxkqzvAJdg1WtwgmEBLMfqrGmPYf8/BXjOd1kXU0dkUBfmr78oO4PlPjHNuJfwXmnwfmpHJc1z/+yPf3RunXRmmWuNVBUpxcjZTwcwk84IFHRY3++52H+YaQ2NPsn9zdQsrpmfwfY21aEngcIt/iniavB6yjAiRdmY9wB7icyGVrYCh9sKWohtZpw5xvweVj7TtkDGRnkCa99ZpOQnUugpQodZgTANj1Tq6BZWk91LnlisGqfPg9dATxtjoAIS4RcHmpdVgoNK5W7RZq/5zdm7rfxJk3+3TnWM92pGUEYkJ405dcIP5opJqfpzujhUzoorti9FldY+L4Y/LvMbRTtpyW1qq8khCh23ssSdEf2R3qBKYPfsQU6omD0jP2ymuzKpY+ItkxITFRxvTjOHDCHvPbEssjitn+JHZwrmxyVsv/q8OVwvRfoS2ULfhlPo+tJvO40J+ntTwf8DRjjeKTT+tPEvym/e5Vz9xwy2wVhBm65PBBKBHKL7z2a0rPfG9bokwVCEpTPEnpouMEUAiYz8+GuU42DFbRnjh8++vjWOZPMahA7wdUjHoWLoIBGYKdeYVSRzOlkvkkuFKQjYqlG9bMENAt/W8tGS2DsFFt9DfthUvSPl39Z06rIvCbW/bj/7G5kCXycWJ9kdA+bY+FmEnHGPIAAAA="/></symbol>
+<symbol id="wow-spell-nature-starfall" viewBox="0 0 48 48"><image width="48" height="48" href="data:image/webp;base64,UklGRuADAABXRUJQVlA4INQDAADwEgCdASosACwAPk0ejEQioaGY7mUAKATEtgBOmZL9WH88vQc3awxm2o3FPoAf2PqK/QA8tL2RfKApf74D8nOPoyk/LcNe1V/gN8gyRoU/IrF7s8L07/y/cG/Vz/iesB7FfJmPW/5cFsTWIG8fq2H60BC1DzuvaMjahygsqnc0/SY3+suECMTpcNV7gxz6KTinXoDHVovhB8zvOba7DDAAAP7+0K2qhiBo/uPzwu755ENbJ1hE9ZxKierGcgkzRrktRwK/ikklOJAY5SY5JitqAd11DWbiU68wmZXiwMd+Q9LbFsjRRf/4h6D8TsvNV+LVCxQwN/Mk/mdn/5xD1TXO5s9Fdtmv60ZtX8+WyDxSPy/uZoAYp4tDC0XlaGs7/95NuOdnE5g7BkvDCUXkW38C9z7X3RaeP/0Nh/9aK94X/TI/e4Qb4AuJS9zWey+sO/3GhD0Ex7LstB9xfCZ73efGWf7F2qlY/4lVNAE/Exeia9kjRz0O+u5eZ/J4/mtEU6h+I54K5/n3Ifsxm9FONtnWPIpq0P7immjjgTS+Z1QV9EvErRUHz+G/Mtv5aTYmcaO5wfH02i6W8B5ZmTyF2eJrTbJ5e1b8//8JjdUrqpAMMWG94f+NBUa3dmATdIUcK5hcqR5PzffSQH5Pk1qKkn+oMsgEmT7z9nA1dB3K+wbG4G3y+zjc13m5ZmaInSr15ZTnqEeCyg8m19Y9YLqJWroGyhqu6fPLd0BhJmzK69YBunZbAPvyCpEIR/2dNGMGKgdKi6RpzfmgxFrFIU4glbtQAsOpmEY/CFV54B0lp09XVREUr1oUdu8pjibLX8f1x3Wj4vuSLI438a41Om+xRz1WYbLKrcFdsHafvgS3XBfKQZE4qq3pd+z/Otq5smebRkpd+21opNICA3oZwJmZeYc4uIi5GUC+1swzbNbUDqmre2D4Ti6Fn12Lv/rlSPsHjOhJqIS/H+vDk0pFIToosl0OesV3XunXWEGe2SBv9P+OTY87f1sPsPmmNtrZsfdakaGAjkUl0ALrxZZz8oW8aSKNQCCuHuV14CWOeh2+GAJmAw4+wh2X0EteXTA4RJX5yK3jv4kACpFUvryuoWUx4Bxt7hv+1QZQsHVPMV6sd/U1z7dNFjtvi0fI9npXo8ISmRheEj/A/w3fazBjgISsFThN4ZHcU3Me9RdtMXjMxujIrWUFH8WnB4XZXDSl+HSfc2EAjbJAPIcni8TOJgIX+/rX+gO//NJGeAe8Mom4yJnadpd7SffHCCk5pRvotp7zDD3Zi7nznY15ZuMHYtHJDA+XfAAAAA=="/></symbol>
+<symbol id="wow-ability-mage-frostfirebolt" viewBox="0 0 48 48"><image width="48" height="48" href="data:image/webp;base64,UklGRvQEAABXRUJQVlA4IOgEAABwFwCdASosACwAPkEYiUQioaEcbt4AKAQEtgBOmUI4G9m/Gv2BKG/G/uZ+NeWvchf3f8yP7l2s/MA/S7/QdSvzAfrH+3PYA/UT2AP6J/XesR9AD9mfS8/dH4Fv3H/bj4Cf12uYnQ896fbfQD/iX2J/J7mFiD3x+AGkCmVeP36U9gf9b/+N2FWDaGaDwc6NbhAHJ2BTrCt9QFWgqJ/5IAp3xwVxlsbaC223tQyEuJ1uZMFrP3lz6+XjXOz0+uZYdhYXCNQAAP7/weNUreEfqZ09Ksu7F27YjRjgZaCpHrmOCCv7hvP9wOrDvv5kYRdv62A/SCFgS92qrtHFMQO+us9yP5AgYU/383yueJhyTPsO9wkY4X5F+Na0HWzbQbr2xPvaXR//yl+pobgkWbr389nMFeYYNvcjwPXQ18A8T8BXBQu7PmV8EMVozI1jW3/dDlFN4hX7MybuisCQFiKDW8/02umVXCc0Z0yrC+0JWIX8L7FNgxi2yd/dXrNewByowbm7B4yoUjlrGQz9Nohnh+Ay9S/gR6IHmnK5Dl6qzA7aNtk6sZ1RflseZt7THiOP1/2hbuw+fU5SWVI0BR/U1P99lcnz+y8DKSBL7Wgci156m4J2caiKBkN0zA+TopA5hwwK4w8W6L2zu5h3H4iNpKhOhQ/Abd7YyLIb1fxltDq+txRf44K+mnl/oe4UDQCar9apPJBDdhQAnhuN6pzEdMeqj/ek5vMV1rs2rz+EjYN2tyzSh0cO84wYyx6g1YrgYI7nasOMlk5ejWN5wbHKESL779l3AYtWo9AqfHZcCwWuMGp3KYR/Oc+GapQAYhalR0cGQeKIWdG4SwiiSoH6KSoCg8VGUjFGVsxdlhiwxSFRRsjPMdmQf1BAEOJSguzQ2Nupe1ET/dcM8AF5OeBcjdz7oYu830sMgJUWV83RHYITnnkMALr5PDF+eGiOM8xE2oP41vkd7FFBKhmQjYTiW2RDX+AsbtzIEDHzGFGelEUbJo00R+ns0GlDF6G1MZsYbPiZVfEHjBhIWyGdRv0D2eni7C1X6b62BC2lKwzOQlQSKxnwfjNrasZzVP7L6vIKd1u0dpTBv/zDCI9WPIxNaPsEZlM0lLLYcbas1RdQlhX4nc26Ibl9JLL+ppfVvfZ8y3YC5Gf+h9o1lHIyV+mY/8XV4EN4p5ddeVJOqBoIDGxOlMuid9ElOqOrVGCOxUGymRq0DSgerBB5P5MTC9qsrFkFsMQ0HTPG8febfsFAOkNYrn7xTBhdBkhBC8D/TYl8nyXrc76O77zO/wDr5N4OonGq39yRaXTPDsLI50hxAm9eoG43hkj1FusfwJaFHSpEO84j368Nd/O8n72OO+JK/z8j0hMNQgOAKHlbLebc8wCHo92vOk8THP8g/j4gTikLw0La4nVUIJsB8Nq/md4GsUwDJ8KBwTP40+49HBVfum6icaUwkeqQ47/PFwlaLtJA2QhynV+lmWP/HcJQv16UNX8tnSOQwWJSe0xS5mUIdyq6xeh+cGGjvm8vfCY5pF0L9/j/hNyX92UYc/n7FCj5tJaAtURMPwy9Tfjl/g3sych7QjSH2xaIip57rpWjd5jNEvC0GkZtSEA/ilkGzORfte2qVES8Q+oXtR7cP7atFkbYFKVOUnB/xx25xK62JIRt2fs7FzeRa9TAAA=="/></symbol>
+<symbol id="wow-ability-warlock-shadowflame" viewBox="0 0 48 48"><image width="48" height="48" href="data:image/webp;base64,UklGRo4EAABXRUJQVlA4IIIEAAAwFACdASosACwAPlEii0QjoiEXHAZkOAUEtgBOmUI+A+I8wStf3bWESQQitsV5gPOK9DHoAf1r/R9YT6AHlvex1/dP+d6VV3N/cPA/wu+WJDNHH+k4Vdrre3YE6TvH56GGgv6Y9g39W98gJeHQPzLoZviFyr9sBK9yKWw177VpDLniwr7EtvDr3Cz1KX6jUtgpSI4KhUnDc/VEuC1AWdjGUi0uh/hwjacXzAD+/x/TZm9Uk5OCE//LfHIBrttw37sbfwB4nasJdfKdEMrrSQZmC8rqIUORsEpIofiP9Jmu6NyokGeX+hDvpfzIDt4Lml0RAS8Tem4VU6wicj+BU41tj+sKUTe+Mxp8TT58mr2gU+mp828z2Cz3//EwlTtfHTTNKB5ti/kURFJt1eEArVhbH6v97VVPpqoemkv2Sk9Mpb1vjyf/DXmSwbY6fhsegMhfwNRz4K4DFT8CSiYz67eXR8H0CP7HmWO9seadnYuqWn6Lfi1m6bv+htnO4ZJJI6yaYL/NZDMzLXexq4zGBe0C326yHHXONtxBzApjfhkO0kN9eCrsyWOTWBPWEJqqiseK2dUxuT9QvgFq3MjEG+80Jwsl+CTld9FQb1Vq/GRpOu4BoBxPNAdE2bxS2Ip/ROf+DhGkwX/bQ7f2j8wOdi414Y8+MuYc6a2fGE2kaUUqTEeoBdMRtHKxuaXd+gwf3bPB3j8eOo07Wss35gEITzrb2BsYE15Xx3JVc7i/7azcP/olBqR7ro30vu+ky4rt+zLP4y+bWYkTooWi0aioICcM99atnjjRgBGhuXfLJoZOWdl8IJnpuatsyFcn4iqPuNPUNoYirDbBiDdKxfcbuSZ5Ve+49Jkesp9j7Tn9ELg9O0JR/Jjqzif7V1z0y1v7qBWOxphJCMRLouBRRAhiZYgMIN1tAR1Juf7paJgRClD53CjwQmkX7uEC45IbsF+cp454nAGUk6P8jRf31uiv+lNYlRklHtRO1SCL1vm3mz1N7tHRpVnEt4vra/xj4BaC79miILx6ZdHLmAvj8GY1C2ZBqK4yQ5I7cZBivt5ZFkUkLWGqMu0DrMj0UFbA9dFmXZu189wfFs5h738zvkeSKn5MyyuHIKYnaERAaHCx8k1BfE9bxaMIj/Trf2rfeAQKlzbIrIDx5nTUhxp6eDRzn8XPP07Cw8y3Ial5SeHkyMo8Oes8O4PO6E+QMu6eotKI6ru3Rh/KAVqKyF3VxDYd4csh5zfMKLeIljWUDxyemtY6vdxVeuFxUf97dvTODiEdjXgP8Y/Bco2zsMlPS1hMEBIzbgooXiN0JhWQbKJgeSu2rUNo6/J/6Besynj6vigjzIbFOuBSke5hsgzkBhXXnoTKDnEC2ZEPvy3SPWJbPxCV3ueGY6OC3Mu3BUweLqAoXj8ep3dO4z+/3CX52aNhaE5I+KOJ0eryywN1lW+eaOUrJ4AHzohcR5eRwSlTq3TtqGrRIjXNpMTl5mVwOX0fZTeUsMk9G7nKiFFCCvOOnmBPdljK1mth0TQfsGSMQ/GBTFgAAA=="/></symbol>
+<symbol id="wow-spell-shadow-shadowworddominate" viewBox="0 0 48 48"><image width="48" height="48" href="data:image/webp;base64,UklGRrADAABXRUJQVlA4IKQDAADwEQCdASosACwAPlEij0WjoiETlJA4BQS2AE6ZQjmHyn8cPxy+SKi/1vWESZQqNsV+zPqJ8ED3UegB/dv7d1onoAeWj7In7kej5gWe+bF9tcSMhxvE53TJmnRfLjQG8z4e2Dq8JMyrj/TbV8k+nWOw0+0o9s9xNUzvEo9HIfrOHY8JVe13csfieHuephmjbCohOiSP6H+O+AD+/et/bt1Pc78Xygnuq0Klb/YQ6OiIXuz3y6zRab52qIM/XCl9NdaWdks4JissVrSf4GKXCvR8zw6mXni29qHK3xAQdVqRf9pU7a9hdM6sgmTk+iRCAWNFIu9rsY/xEbfUfOGv0OKpkrfUV7g9oM3fDTy6DLe3N90YnUUuk7EHmp7lgPzHH1nyqN37fAC0FjoazVHGGWz/17lJf9dXQxkinnODxLdQPEAs3OWZohnAFHPGsHdsJmwO643njJYBfYgF9zrOfYO3pfy0UK5a5nriEC6bPh9I8Wgpuos6MY2s8nipu9mZirMklWC0E4kStV7akLdTFjk9voE2MYLqxNbu3vK9/lfN3lLjnPmoLITbk1f4dFkXzpOPd2Tke1xY1vGvh/+CXUp9LYWUttzvOqZ0A8Pzj3E4xf7HQ0NuzRI8IrmTZ19iDtRL2fez8RKJBZf8xAySh3BlAFDnQUaACzGZ5P59W+/Pn3ngNWVSP69fObgMMgv42qKZBQPw2lN7Ue2ZN279w5saLX4T/ZTpxn9bWYmKriBvjPPlQE74yiP5ulVPrD5lSv0laLR/fsVWc5fcA3Wd9J7XvqGz1VOIZKvU54tWcn9f43dsAMrxf7dQLVts2mfEL1l7E7ucre60muapSS3YV71dTqxOqsCzg7D/sTpzwzac/i9NYzhKAxu5WuJrZIuQnjlZ+j2j6E3wbCtjg4m3Vw0bHADHczyEH4X/Pq8NqyY6PVCk6g7R1Ls/+fjz8ZQK6hcnu/xPOA0B0eCC+Cc/shNuOZ57neHTB3vDyLyLLR0BsiBGq9WG18YJWYKchYd3NrmYxS1d9jSr+5RTwGtFwO7x/8QDFyzHGdvg6TPwejA4C/pu58VmIiLnsXDGeIcPuN3kp6l3oQ8tGAJw8a6B4bWUF5Ug89Bh5z86wejZOtzCT6EQ34ezKmjjE8k3jEk6FJUh9SzXQuS1ww9L8kHKvhbToR5t6a+gzP7Has9RflnM8BTKsMda3hw1/+az1Da1sroXvgtj9pvBbAc9LW32xm69vIAAAA=="/></symbol></defs>
   <defs>
     <!-- A spell of several schools: the gradient spans the whole bar and shows only where it has filled. -->
     <linearGradient id="frostfire" gradientUnits="userSpaceOnUse" x1="27" y1="0" x2="409" y2="0">
@@ -40,14 +49,14 @@
 
   <!-- Fireball: Fire -->
   <g transform="translate(20,56)">
-    <rect class="icon" width="22" height="22" fill="#b35a00"/>
+    <rect class="icon" width="22" height="22" fill="#b35a00"/><use href="#wow-spell-fire-flamebolt" x="0.5" y="0.5" width="21" height="21"/>
     <rect class="frame" x="26" width="384" height="22"/>
     <rect x="27" y="1" width="382" height="20" fill="#666666" fill-opacity="0.25"/>
     <rect x="27" y="1" width="275" height="20" fill="#666666"/>
     <text class="name" x="31" y="15">Fireball</text><text class="time" x="405" y="15">1.0</text>
   </g>
   <g transform="translate(450,56)">
-    <rect class="icon" width="22" height="22" fill="#b35a00"/>
+    <rect class="icon" width="22" height="22" fill="#b35a00"/><use href="#wow-spell-fire-flamebolt" x="0.5" y="0.5" width="21" height="21"/>
     <rect class="frame" x="26" width="384" height="22"/>
     <rect x="27" y="1" width="382" height="20" fill="#ff8000" fill-opacity="0.25"/>
     <rect x="27" y="1" width="275" height="20" fill="#ff8000"/>
@@ -56,14 +65,14 @@
 
   <!-- Frostbolt: Frost -->
   <g transform="translate(20,94)">
-    <rect class="icon" width="22" height="22" fill="#2f7fb3"/>
+    <rect class="icon" width="22" height="22" fill="#2f7fb3"/><use href="#wow-spell-frost-frostbolt02" x="0.5" y="0.5" width="21" height="21"/>
     <rect class="frame" x="26" width="384" height="22"/>
     <rect x="27" y="1" width="382" height="20" fill="#666666" fill-opacity="0.25"/>
     <rect x="27" y="1" width="172" height="20" fill="#666666"/>
     <text class="name" x="31" y="15">Frostbolt</text><text class="time" x="405" y="15">1.6</text>
   </g>
   <g transform="translate(450,94)">
-    <rect class="icon" width="22" height="22" fill="#2f7fb3"/>
+    <rect class="icon" width="22" height="22" fill="#2f7fb3"/><use href="#wow-spell-frost-frostbolt02" x="0.5" y="0.5" width="21" height="21"/>
     <rect class="frame" x="26" width="384" height="22"/>
     <rect x="27" y="1" width="382" height="20" fill="#66ccff" fill-opacity="0.25"/>
     <rect x="27" y="1" width="172" height="20" fill="#66ccff"/>
@@ -72,14 +81,14 @@
 
   <!-- Shadow Bolt: Shadow -->
   <g transform="translate(20,132)">
-    <rect class="icon" width="22" height="22" fill="#5a3d99"/>
+    <rect class="icon" width="22" height="22" fill="#5a3d99"/><use href="#wow-spell-shadow-shadowbolt" x="0.5" y="0.5" width="21" height="21"/>
     <rect class="frame" x="26" width="384" height="22"/>
     <rect x="27" y="1" width="382" height="20" fill="#666666" fill-opacity="0.25"/>
     <rect x="27" y="1" width="344" height="20" fill="#666666"/>
     <text class="name" x="31" y="15">Shadow Bolt</text><text class="time" x="405" y="15">0.3</text>
   </g>
   <g transform="translate(450,132)">
-    <rect class="icon" width="22" height="22" fill="#5a3d99"/>
+    <rect class="icon" width="22" height="22" fill="#5a3d99"/><use href="#wow-spell-shadow-shadowbolt" x="0.5" y="0.5" width="21" height="21"/>
     <rect class="frame" x="26" width="384" height="22"/>
     <rect x="27" y="1" width="382" height="20" fill="#9966e6" fill-opacity="0.25"/>
     <rect x="27" y="1" width="344" height="20" fill="#9966e6"/>
@@ -88,14 +97,14 @@
 
   <!-- Healing Touch: Nature -->
   <g transform="translate(20,170)">
-    <rect class="icon" width="22" height="22" fill="#3a8a3a"/>
+    <rect class="icon" width="22" height="22" fill="#3a8a3a"/><use href="#wow-spell-nature-healingtouch" x="0.5" y="0.5" width="21" height="21"/>
     <rect class="frame" x="26" width="384" height="22"/>
     <rect x="27" y="1" width="382" height="20" fill="#666666" fill-opacity="0.25"/>
     <rect x="27" y="1" width="115" height="20" fill="#666666"/>
     <text class="name" x="31" y="15">Healing Touch</text><text class="time" x="405" y="15">2.4</text>
   </g>
   <g transform="translate(450,170)">
-    <rect class="icon" width="22" height="22" fill="#3a8a3a"/>
+    <rect class="icon" width="22" height="22" fill="#3a8a3a"/><use href="#wow-spell-nature-healingtouch" x="0.5" y="0.5" width="21" height="21"/>
     <rect class="frame" x="26" width="384" height="22"/>
     <rect x="27" y="1" width="382" height="20" fill="#4dd94d" fill-opacity="0.25"/>
     <rect x="27" y="1" width="115" height="20" fill="#4dd94d"/>
@@ -104,14 +113,14 @@
 
   <!-- Smite: Holy -->
   <g transform="translate(20,208)">
-    <rect class="icon" width="22" height="22" fill="#b3a050"/>
+    <rect class="icon" width="22" height="22" fill="#b3a050"/><use href="#wow-spell-holy-holysmite" x="0.5" y="0.5" width="21" height="21"/>
     <rect class="frame" x="26" width="384" height="22"/>
     <rect x="27" y="1" width="382" height="20" fill="#666666" fill-opacity="0.25"/>
     <rect x="27" y="1" width="229" height="20" fill="#666666"/>
     <text class="name" x="31" y="15">Smite</text><text class="time" x="405" y="15">1.0</text>
   </g>
   <g transform="translate(450,208)">
-    <rect class="icon" width="22" height="22" fill="#b3a050"/>
+    <rect class="icon" width="22" height="22" fill="#b3a050"/><use href="#wow-spell-holy-holysmite" x="0.5" y="0.5" width="21" height="21"/>
     <rect class="frame" x="26" width="384" height="22"/>
     <rect x="27" y="1" width="382" height="20" fill="#ffe680" fill-opacity="0.25"/>
     <rect x="27" y="1" width="229" height="20" fill="#ffe680"/>
@@ -120,14 +129,14 @@
 
   <!-- Arcane Missiles: Arcane, a channel -->
   <g transform="translate(20,246)">
-    <rect class="icon" width="22" height="22" fill="#b350b3"/>
+    <rect class="icon" width="22" height="22" fill="#b350b3"/><use href="#wow-spell-nature-starfall" x="0.5" y="0.5" width="21" height="21"/>
     <rect class="frame" x="26" width="384" height="22"/>
     <rect x="27" y="1" width="382" height="20" fill="#666666" fill-opacity="0.25"/>
     <rect x="27" y="1" width="210" height="20" fill="#666666"/>
     <text class="name" x="31" y="15">Arcane Missiles</text><text class="time" x="405" y="15">2.7</text>
   </g>
   <g transform="translate(450,246)">
-    <rect class="icon" width="22" height="22" fill="#b350b3"/>
+    <rect class="icon" width="22" height="22" fill="#b350b3"/><use href="#wow-spell-nature-starfall" x="0.5" y="0.5" width="21" height="21"/>
     <rect class="frame" x="26" width="384" height="22"/>
     <rect x="27" y="1" width="382" height="20" fill="#ff80ff" fill-opacity="0.25"/>
     <rect x="27" y="1" width="210" height="20" fill="#ff80ff"/>
@@ -136,14 +145,14 @@
 
   <!-- Frostfire Bolt: Fire and Frost -->
   <g transform="translate(20,284)">
-    <rect class="icon" width="22" height="22" fill="url(#frostfireIcon)"/>
+    <rect class="icon" width="22" height="22" fill="url(#frostfireIcon)"/><use href="#wow-ability-mage-frostfirebolt" x="0.5" y="0.5" width="21" height="21"/>
     <rect class="frame" x="26" width="384" height="22"/>
     <rect x="27" y="1" width="382" height="20" fill="#666666" fill-opacity="0.25"/>
     <rect x="27" y="1" width="191" height="20" fill="#666666"/>
     <text class="name" x="31" y="15">Frostfire Bolt</text><text class="time" x="405" y="15">1.5</text>
   </g>
   <g transform="translate(450,284)">
-    <rect class="icon" width="22" height="22" fill="url(#frostfireIcon)"/>
+    <rect class="icon" width="22" height="22" fill="url(#frostfireIcon)"/><use href="#wow-ability-mage-frostfirebolt" x="0.5" y="0.5" width="21" height="21"/>
     <rect class="frame" x="26" width="384" height="22"/>
     <rect x="27" y="1" width="191" height="20" fill="url(#frostfire)"/>
     <text class="name" x="31" y="15">Frostfire Bolt</text><text class="time" x="405" y="15">1.5</text>
@@ -151,14 +160,14 @@
 
   <!-- Shadow Flame: Fire and Shadow, on a boss's bar -->
   <g transform="translate(20,322)">
-    <rect class="icon" width="22" height="22" fill="url(#shadowflameIcon)"/>
+    <rect class="icon" width="22" height="22" fill="url(#shadowflameIcon)"/><use href="#wow-ability-warlock-shadowflame" x="0.5" y="0.5" width="21" height="21"/>
     <rect class="frame" x="26" width="384" height="22"/>
     <rect x="27" y="1" width="382" height="20" fill="#666666" fill-opacity="0.25"/>
     <rect x="27" y="1" width="306" height="20" fill="#666666"/>
     <text class="name" x="31" y="15">Shadow Flame</text><text class="time" x="405" y="15">0.4</text>
   </g>
   <g transform="translate(450,322)">
-    <rect class="icon" width="22" height="22" fill="url(#shadowflameIcon)"/>
+    <rect class="icon" width="22" height="22" fill="url(#shadowflameIcon)"/><use href="#wow-ability-warlock-shadowflame" x="0.5" y="0.5" width="21" height="21"/>
     <rect class="frame" x="26" width="384" height="22"/>
     <rect x="27" y="1" width="306" height="20" fill="url(#shadowflame)"/>
     <text class="name" x="31" y="15">Shadow Flame</text><text class="time" x="405" y="15">0.4</text>
@@ -168,13 +177,13 @@
 
   <!-- An interrupted Fireball: ElvUI's interrupted colour on both sides -->
   <g transform="translate(20,384)">
-    <rect class="icon" width="22" height="22" fill="#b35a00"/>
+    <rect class="icon" width="22" height="22" fill="#b35a00"/><use href="#wow-spell-fire-flamebolt" x="0.5" y="0.5" width="21" height="21"/>
     <rect class="frame" x="26" width="384" height="22"/>
     <rect x="27" y="1" width="382" height="20" fill="#333333"/>
     <text class="name" x="31" y="15">Interrupted</text>
   </g>
   <g transform="translate(450,384)">
-    <rect class="icon" width="22" height="22" fill="#b35a00"/>
+    <rect class="icon" width="22" height="22" fill="#b35a00"/><use href="#wow-spell-fire-flamebolt" x="0.5" y="0.5" width="21" height="21"/>
     <rect class="frame" x="26" width="384" height="22"/>
     <rect x="27" y="1" width="382" height="20" fill="#333333"/>
     <text class="name" x="31" y="15">Interrupted</text>
@@ -182,14 +191,14 @@
 
   <!-- Dominate Mind, which cannot be interrupted: ElvUI's colour for that on both sides -->
   <g transform="translate(20,422)">
-    <rect class="icon" width="22" height="22" fill="#5a3d99"/>
+    <rect class="icon" width="22" height="22" fill="#5a3d99"/><use href="#wow-spell-shadow-shadowworddominate" x="0.5" y="0.5" width="21" height="21"/>
     <rect class="frame" x="26" width="384" height="22"/>
     <rect x="27" y="1" width="382" height="20" fill="#c74040" fill-opacity="0.25"/>
     <rect x="27" y="1" width="153" height="20" fill="#c74040"/>
     <text class="name" x="31" y="15">Dominate Mind</text><text class="time" x="405" y="15">1.2</text>
   </g>
   <g transform="translate(450,422)">
-    <rect class="icon" width="22" height="22" fill="#5a3d99"/>
+    <rect class="icon" width="22" height="22" fill="#5a3d99"/><use href="#wow-spell-shadow-shadowworddominate" x="0.5" y="0.5" width="21" height="21"/>
     <rect class="frame" x="26" width="384" height="22"/>
     <rect x="27" y="1" width="382" height="20" fill="#c74040" fill-opacity="0.25"/>
     <rect x="27" y="1" width="153" height="20" fill="#c74040"/>
