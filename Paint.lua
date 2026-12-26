@@ -3,9 +3,10 @@
 --
 -- Several schools: a gradient across the whole bar, from the first school (where the cast starts)
 -- to the last, in pieces of equal width, one piece between each two schools (a texture gradient has
--- only two colours). The pieces use ElvUI's bar texture and lie above the fill, which is hidden;
--- a mask anchored to the fill's edge shows them only where the bar has filled, so the colours stay
--- in place while the bar grows. A failed cast hides them again, so ElvUI's fail colour shows.
+-- only two colours). Each repeats one column of ElvUI's bar texture: its shading from top to bottom,
+-- without a pattern that would run through the colours. They lie above the fill, which is hidden; a
+-- mask anchored to the fill's edge shows them only where the bar has filled, so the colours stay in
+-- place while the bar grows. A failed cast hides them again, so ElvUI's fail colour shows.
 
 local _, ns = ... ---@type string, SchoolCastbarNamespace
 local E = ElvUI[1]
@@ -14,6 +15,8 @@ local S = ns.Schools
 
 -- At most 7 schools: 6 pieces between them.
 local MAX_PIECES = 6
+-- The one column of ElvUI's bar texture that a gradient is drawn with: its middle.
+local COLUMN = 0.5
 
 -- The school names of the cast being painted, filled by S.Split and reused for every cast.
 ---@type string[]
@@ -32,6 +35,7 @@ local function Pieces(bar)
         -- ARTWORK 1: above the fill (ARTWORK 0), below ElvUI's spark, ticks and text (OVERLAY).
         local piece = bar:CreateTexture(nil, "ARTWORK", nil, 1)
         piece:AddMaskTexture(mask)
+        piece:SetTexCoord(COLUMN, COLUMN, 0, 1)
         piece:Hide()
         pieces.list[i] = { texture = piece, from = CreateColor(1, 1, 1, 1), to = CreateColor(1, 1, 1, 1) }
     end
@@ -95,12 +99,10 @@ local function Gradient(bar, count)
                 -- Filling from the right: the cast starts there, so the colours run right to left.
                 tex:SetPoint("TOPRIGHT", bar, "TOPRIGHT", -left * width, 0)
                 tex:SetPoint("BOTTOMLEFT", bar, "BOTTOMRIGHT", -right * width, 0)
-                tex:SetTexCoord(1 - right, 1 - left, 0, 1)
                 tex:SetGradient("HORIZONTAL", piece.to --[[@as colorRGBA]], piece.from --[[@as colorRGBA]])
             else
                 tex:SetPoint("TOPLEFT", bar, "TOPLEFT", left * width, 0)
                 tex:SetPoint("BOTTOMRIGHT", bar, "BOTTOMLEFT", right * width, 0)
-                tex:SetTexCoord(left, right, 0, 1)
                 tex:SetGradient("HORIZONTAL", piece.from --[[@as colorRGBA]], piece.to --[[@as colorRGBA]])
             end
             tex:Show()

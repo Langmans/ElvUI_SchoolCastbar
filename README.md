@@ -75,9 +75,10 @@ loads late) is coloured as soon as it arrives.
   `SPELL_TEXT_UPDATE`.
 - `Paint.lua` colours a bar. One school goes through ElvUI's own
   `UF:SetStatusBarColor`, which also tints the background and keeps a transparent
-  bar's alpha. Several schools: pieces of ElvUI's bar texture across the whole bar,
-  each a two-colour gradient (`SetGradient`) between two schools, above the hidden
-  fill; a mask anchored to the fill's edge shows them only where the bar has
+  bar's alpha. Several schools: pieces across the whole bar, each a two-colour
+  gradient (`SetGradient`) between two schools, above the hidden fill. They repeat
+  one column of ElvUI's bar texture, so its shading from top to bottom stays and no
+  pattern runs through the colours; a mask anchored to the fill's edge shows them only where the bar has
   filled, so the colours stay put as the bar grows. A bar that fills from the right
   gets everything mirrored. With ElvUI's "invert colours" the first school's
   colour is used alone.
