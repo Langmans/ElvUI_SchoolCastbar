@@ -1,12 +1,12 @@
 -- The plugin's page in ElvUI's options, among the plugins in its side bar, in three tabs:
 -- - General: the bars it colours, the gradient, reading the description;
--- - Colours: a colour per school, and the defaults back;
+-- - Colours: LibOldSchool's, shared with the player's other addons: a colour per school, the
+--   defaults back, and "Only for this addon";
 -- - Spells: a spell's schools of the player's own choice (SpellsTab.lua).
 
 local addon, ns = ... ---@type string, SchoolCastbarNamespace
-local E, P = ElvUI[1], ElvUI[4]
+local E = ElvUI[1]
 local L = LibStub("AceLocale-3.0"):GetLocale(addon)
-local S = ns.Schools
 
 -- The plugin's name in the side bar, in the Fire colour.
 local TITLE = "|cffff8000%s|r"
@@ -97,44 +97,7 @@ end
 
 ---@return table
 local function ColorsTab()
-    local args = {
-        reset = {
-            type = "execute",
-            order = 100,
-            name = L.RESET,
-            func = function()
-                for school, color in pairs(P.schoolCastbar.colors) do
-                    local own = ns.db().colors[school]
-                    own.r, own.g, own.b = color.r, color.g, color.b
-                end
-                ns.RepaintAll()
-            end,
-        },
-    }
-    for order, school in ipairs(S.order) do
-        args[school] = { type = "color", order = order, name = L[school] }
-    end
-    return {
-        type = "group",
-        order = 2,
-        name = L.COLORS,
-        ---@param info string[]
-        ---@return number, number, number
-        get = function(info)
-            local c = ns.db().colors[info[#info]]
-            return c.r, c.g, c.b
-        end,
-        ---@param info string[]
-        ---@param r number
-        ---@param g number
-        ---@param b number
-        set = function(info, r, g, b)
-            local c = ns.db().colors[info[#info]]
-            c.r, c.g, c.b = r, g, b
-            ns.RepaintAll()
-        end,
-        args = args,
-    }
+    return { type = "group", order = 2, name = L.COLORS, args = { schools = ns.schools:Options(1) } }
 end
 
 ---LibElvUIPlugin calls this once ElvUI's options are loaded.

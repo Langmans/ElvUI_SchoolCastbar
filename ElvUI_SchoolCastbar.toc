@@ -20,6 +20,7 @@
 ## X-License: MIT
 ## IconTexture: Interface\Icons\Spell_Fire_FlameBolt
 
+Libs\LibOldSchool-1.0\lib.xml
 Locales\enUS.lua
 Compat.lua
 Data\ClassicEra.lua

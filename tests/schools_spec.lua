@@ -5,12 +5,17 @@ local FIREBALL, FROSTFIRE = 133, 401502
 -- Spell IDs the tables do not have: an NPC's spells, say.
 local NPC_BOLT, NPC_FLAME, NPC_SHADOW = 999001, 999002, 999003
 
+---The colours the plugin paints with, by school name: LibOldSchool's.
 local function colors(client)
-    return client.E.db.schoolCastbar.colors
+    return setmetatable({}, {
+        __index = function(_, school)
+            return client.ns.schools:Get(school)
+        end,
+    })
 end
 
 local function rgba(color)
-    return { color.r, color.g, color.b, 1 }
+    return { color[1], color[2], color[3], 1 }
 end
 
 describe("the client's spell table", function()

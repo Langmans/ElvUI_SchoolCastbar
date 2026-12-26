@@ -214,5 +214,7 @@ function S.Load()
     local saved = ElvUI_SchoolCastbarDB
     saved.overrides = saved.overrides or {}
     saved.learned = saved.learned or {}
+    -- LibOldSchool's share of the colours, kept here for the library (Castbar.lua).
+    saved.schools = saved.schools or {}
     S.overrides, S.learned = saved.overrides, saved.learned
 end

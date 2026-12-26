@@ -15,7 +15,10 @@ the bar.
   Imp casting Firebolt in Fire's colour), **the bosses and the arena opponents**,
   each to be switched off; **the party's** too, off at first. ElvUI's raid frames
   have no cast bar.
-- **A colour per school**, on the plugin's own page.
+- **A colour per school**, on the Colours tab, from
+  [LibOldSchool-1.0](https://github.com/Langmans/LibOldSchool-1.0): shared with the
+  player's other addons that have it, so a colour changed in one changes in all.
+  "Only for this addon" keeps this plugin's own, once another addon has the library.
 - **ElvUI's colours stay** for a failed or interrupted cast, for a cast that
   cannot be interrupted, and for a spell whose school nothing knows.
 - **Your own choice per spell**: on the Spells tab, a list at the left of your own
@@ -91,7 +94,10 @@ loads late) is coloured as soon as it arrives.
 - `Options.lua` adds the page to ElvUI's options (`E.Options.args.ElvUI_SchoolCastbar`).
   The settings live in ElvUI's profile (`E.db.schoolCastbar`); your choices per
   spell and what the combat log named are account-wide (`ElvUI_SchoolCastbarDB`;
-  a spell turned off is kept as 0).
+  a spell turned off is kept as 0), and so are the school colours: LibOldSchool keeps
+  its share in `ElvUI_SchoolCastbarDB.schools` (`ns.schools`, made in `Castbar.lua`).
+  A profile's own `colors` from before the library are taken over the first time,
+  as long as the shared ones were never changed.
 - `SpellsTab.lua` is the Spells tab, an AceConfig tree. ElvUI's options are a
   table built once, so the list is built again (and
   `E.Libs.AceConfigRegistry:NotifyChange("ElvUI")` redraws it) when a spell comes
@@ -111,7 +117,12 @@ Tests and checks run with Lua 5.1 from the repository root:
 lua tests/check.lua           StyLua, WoW Lua LS, then the tests with coverage
 lua tests/check.lua test      the tests only
 lua tests/check.lua format    formats all Lua with StyLua
+lua tests/check.lua libs      fetches Libs/ from the .pkgmeta externals
 ```
+
+The libraries (LibOldSchool-1.0) are `.pkgmeta` externals, never committed:
+`tests/libs.lua` fetches them into `Libs/` before the tests and the lint, as the
+packager does for a release. LibStub comes with ElvUI.
 
 `tests/setup-lua.ps1` installs Lua, LuaRocks, the test rocks and StyLua into `.lua\`
 on Windows. `tests/wow.lua` simulates the client and the part of ElvUI the plugin

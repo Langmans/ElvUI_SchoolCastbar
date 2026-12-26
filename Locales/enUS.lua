@@ -33,9 +33,9 @@ L.DEBUG_normal = "Normal"
 L.DEBUG_metrics = "Normal and metrics"
 L.DEBUG_detailed = "Detailed"
 
--- The Colours tab: a colour per school, and putting them back.
+-- The Colours tab (LibOldSchool's group, which names its own parts), and the schools' names on the
+-- Spells tab.
 L.COLORS = "Colours"
-L.RESET = "Default colours"
 L.physical = "Physical"
 L.holy = "Holy"
 L.fire = "Fire"

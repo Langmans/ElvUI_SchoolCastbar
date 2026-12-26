@@ -50,13 +50,13 @@ function ns.Clear(bar)
     bar:GetStatusBarTexture():SetAlpha(1)
 end
 
----Sets a colour object to a school's colour from the settings, at the given alpha.
+---Sets a colour object to a school's colour (LibOldSchool's), at the given alpha.
 ---@param color ColorMixin
 ---@param school string
 ---@param alpha number
 local function SetSchoolColor(color, school, alpha)
-    local c = ns.db().colors[school]
-    color:SetRGBA(c.r, c.g, c.b, alpha)
+    local c = ns.schools:Get(school) --[[@as number[] ]]
+    color:SetRGBA(c[1], c[2], c[3], alpha)
 end
 
 ---The gradient across the bar for count schools.
@@ -144,8 +144,8 @@ function ns.Paint(bar, again)
     end
 
     local count = S.Split(mask, schools)
-    local first = db.colors[schools[1]]
-    UF:SetStatusBarColor(bar, first.r, first.g, first.b)
+    local first = ns.schools:Get(schools[1]) --[[@as number[] ]]
+    UF:SetStatusBarColor(bar, first[1], first[2], first[3])
     if count > 1 and db.gradient and not bar.invertColors then
         Gradient(bar, count)
     else

@@ -1,5 +1,13 @@
 package-as: ElvUI_SchoolCastbar
 
+# Fetched at package time and never committed; tests/libs.lua reads this block and fetches the same
+# into Libs/ for the tests. LibStub comes with ElvUI, which the plugin needs.
+externals:
+  # The colours of the spell schools, shared by our addons; our own library, the tag is its MINOR.
+  Libs/LibOldSchool-1.0:
+    url: https://github.com/Langmans/LibOldSchool-1.0.git
+    tag: 1
+
 ignore:
   - annotations
   - coverage

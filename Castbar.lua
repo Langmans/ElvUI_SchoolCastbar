@@ -35,17 +35,34 @@ P.schoolCastbar = {
     units = { player = true, target = true, focus = true, pet = true, boss = true, arena = true, party = false },
     gradient = true,
     tooltip = true,
-    -- Picked to tell apart on a dark bar: Fire orange, Frost icy blue, Shadow purple and so on.
-    colors = {
-        physical = { r = 0.78, g = 0.61, b = 0.43 },
-        holy = { r = 1, g = 0.9, b = 0.5 },
-        fire = { r = 1, g = 0.5, b = 0 },
-        nature = { r = 0.3, g = 0.85, b = 0.3 },
-        frost = { r = 0.4, g = 0.8, b = 1 },
-        shadow = { r = 0.6, g = 0.4, b = 0.9 },
-        arcane = { r = 1, g = 0.5, b = 1 },
-    },
+    -- The colours are LibOldSchool's (Initialize); a profile may still hold its own `colors` from before.
 }
+
+-- The defaults the profile's own colours were kept against: ElvUI saves only what differs from
+-- them, so a colour can come back without its green or blue.
+local PROFILE_DEFAULTS = {
+    physical = { 0.78, 0.61, 0.43 },
+    holy = { 1, 0.9, 0.5 },
+    fire = { 1, 0.5, 0 },
+    nature = { 0.3, 0.85, 0.3 },
+    frost = { 0.4, 0.8, 1 },
+    shadow = { 0.6, 0.4, 0.9 },
+    arcane = { 1, 0.5, 1 },
+}
+
+---The colours this profile had before LibOldSchool, each made whole from PROFILE_DEFAULTS; nil for none.
+---@return table<string, number[]>?
+local function ProfileColors()
+    local own = ns.db().colors
+    if not own then return nil end
+    ---@type table<string, number[]>
+    local whole = {}
+    for name, color in pairs(own) do
+        local default = PROFILE_DEFAULTS[name]
+        if default then whole[name] = { color.r or default[1], color.g or default[2], color.b or default[3] } end
+    end
+    return whole
+end
 
 -- Returns the line's fields: time, subevent, ..., spell ID, spell name, school mask (the 14th).
 local GetCombatLogInfo = C_CombatLog and C_CombatLog.GetCurrentEventInfo --[[@as (fun(): number, string, boolean, string, string, number, number, string, string, number, number, number, string, number)?]]
@@ -138,6 +155,17 @@ end
 
 function M:Initialize()
     S.Load()
+    -- The school colours, shared with the player's other addons that have LibOldSchool, kept
+    -- account-wide; the first time it takes over the colours this profile had before.
+    ns.schools = LibStub("LibOldSchool-1.0"):New({
+        ---@return LibOldSchoolSaved
+        saved = function()
+            -- Made by S.Load, above.
+            return ElvUI_SchoolCastbarDB.schools --[[@as LibOldSchoolSaved]]
+        end,
+        onChange = ns.RepaintAll,
+        was = ProfileColors,
+    })
     ns.ConnectDebug()
     LibStub("LibElvUIPlugin-1.0"):RegisterPlugin(addon, ns.InsertOptions)
     self:SecureHook(UF, "Configure_Castbar", "Attach")

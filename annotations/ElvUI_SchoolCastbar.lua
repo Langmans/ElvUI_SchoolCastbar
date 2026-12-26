@@ -80,7 +80,7 @@ ElvUI = nil
 ---@field gradient boolean
 ---@field tooltip boolean
 ---@field oapDebug string how much goes to the debug addons: "errors", "normal", "metrics", "detailed"
----@field colors table<string, SchoolCastbarColor> by school name
+---@field colors? table<string, SchoolCastbarColor> by school name: only what a profile kept from before LibOldSchool
 
 ---The plugin's module: an ElvUI module with AceHook and AceEvent mixed in.
 ---@class SchoolCastbarModule
@@ -96,6 +96,7 @@ ElvUI = nil
 ---@class SchoolCastbarNamespace
 ---@field data? table<number, number> the client's spell table: school mask by spell ID (Data\)
 ---@field Schools SchoolCastbarSchools
+---@field schools LibOldSchoolColors the school colours, shared with the player's other addons (Castbar.lua)
 ---@field C SchoolCastbarCompat the client's API under the plugin's name (Compat.lua)
 ---@field units table<string, string>
 ---@field unitOrder string[]
@@ -142,6 +143,7 @@ ElvUI = nil
 ---@class SchoolCastbarSaved
 ---@field overrides? table<string, number>
 ---@field learned? table<string, number>
+---@field schools? LibOldSchoolSaved LibOldSchool's share of the colours, account-wide
 
 ---@type SchoolCastbarSaved?
 ElvUI_SchoolCastbarDB = nil

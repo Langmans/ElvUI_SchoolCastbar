@@ -15,6 +15,7 @@
 ---@field oapDebug boolean? OAP Debug installed: its calls go to client.debugCalls
 ---@field debugLog boolean? _DebugLog installed (DLAPI): its lines go to client.debugCalls too
 ---@field debugLevel string? the plugin's OAP Debug setting in the profile
+---@field profileColors table? school colours ({ r =, g =, b = } by name) the ElvUI profile kept from before LibOldSchool
 
 -- What ElvUI colours a cast with, unless the plugin does: its cast colour and its fail colour.
 ELVUI_COLOR = { 0.31, 0.41, 0.53 }
@@ -301,7 +302,8 @@ function NewClient(opts)
         }
     end
 
-    -- LibStub with the libraries the plugin asks for: AceLocale (enough of it) and LibElvUIPlugin.
+    -- LibStub, as ElvUI brings it: the libraries the plugin asks for, AceLocale (enough of it) and
+    -- LibElvUIPlugin, and NewLibrary for the ones the .toc loads from Libs/ (LibOldSchool).
     local locales = {}
     local libs = {
         ["AceLocale-3.0"] = {
@@ -325,9 +327,24 @@ function NewClient(opts)
             end,
         },
     }
-    function LibStub(name)
-        return assert(libs[name], "no library " .. name)
+    local minors = {}
+    LibStub = setmetatable({}, {
+        __call = function(_, name)
+            return assert(libs[name], "no library " .. name)
+        end,
+    })
+    ---As LibStub's: the library's table, or nil when a copy at least as new is loaded already.
+    function LibStub:NewLibrary(major, minor)
+        if minors[major] and minors[major] >= minor then return nil end
+        minors[major] = minor
+        libs[major] = libs[major] or {}
+        return libs[major]
     end
+    -- The game's: calls a function, its errors kept from the caller; and the time, as os.time.
+    function securecallfunction(fn, ...)
+        return fn(...)
+    end
+    time = os.time
 
     -- ElvUI: E with its modules and profile defaults (P), the UnitFrames module.
     local E, P = { Modern = modern, media = { blankTex = "blank" } }, {}
@@ -480,6 +497,8 @@ function NewClient(opts)
     -- initialises the plugin's module.
     E.db = copy(P)
     if opts.debugLevel then E.db.schoolCastbar.oapDebug = opts.debugLevel end
+    -- Colours the profile kept from before the plugin had LibOldSchool.
+    if opts.profileColors then E.db.schoolCastbar.colors = copy(opts.profileColors) end
     client:BuildFrame("player")
     client:BuildFrame("target")
     if not opts.noFocus then client:BuildFrame("focus") end

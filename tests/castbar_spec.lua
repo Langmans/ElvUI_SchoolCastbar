@@ -2,13 +2,18 @@
 
 local FIREBALL, FROSTBOLT, FROSTFIRE = 133, 116, 401502
 
----The colour a settings entry holds, as the bar gets it: r, g, b, alpha.
+---A school's colour ({ r, g, b }), as the bar gets it: r, g, b, alpha.
 local function rgba(color, alpha)
-    return { color.r, color.g, color.b, alpha or 1 }
+    return { color[1], color[2], color[3], alpha or 1 }
 end
 
+---The colours the plugin paints with, by school name: LibOldSchool's.
 local function colors(client)
-    return client.E.db.schoolCastbar.colors
+    return setmetatable({}, {
+        __index = function(_, school)
+            return client.ns.schools:Get(school)
+        end,
+    })
 end
 
 describe("a spell of one school", function()
@@ -23,7 +28,7 @@ describe("a spell of one school", function()
         local client = NewClient({ client = "forever" })
         local bar = client:Cast("player", "Frostbolt", FROSTBOLT)
         local frost = colors(client).frost
-        assert.same({ frost.r * 0.35, frost.g * 0.35, frost.b * 0.35, 1 }, bar.bg.color)
+        assert.same({ frost[1] * 0.35, frost[2] * 0.35, frost[3] * 0.35, 1 }, bar.bg.color)
     end)
 
     it("keeps the alpha ElvUI gives a transparent bar", function()

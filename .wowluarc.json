@@ -1,7 +1,7 @@
 {
     "flavors": ["forever", "classic_era", "classic"],
-    "library": ["annotations/"],
-    "ignore": ["tests/", "tools/", "coverage/", ".release/", ".lua/", ".luarocks/", ".busted", ".luacov", "*.rockspec"],
+    "library": ["annotations/", "Libs/"],
+    "ignore": ["tests/", "tools/", ".cache/", "coverage/", ".release/", ".lua/", ".luarocks/", ".busted", ".luacov", "*.rockspec"],
     "diagnostics": {
         "enable": [
             "need-check-nil",

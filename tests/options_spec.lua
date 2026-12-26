@@ -59,22 +59,72 @@ describe("the general tab", function()
 end)
 
 describe("the colours tab", function()
+    ---LibOldSchool's group on the tab: a colour per school, Reset, and "Only for this addon".
+    local function schools(client)
+        return page(client).args.colors.args.schools
+    end
+
+    it("holds LibOldSchool's colours, shared with the player's other addons", function()
+        local client = NewClient({ client = "forever" })
+        local group = schools(client)
+        assert.equal("group", group.type)
+        assert.truthy(group.args.fire and group.args.reset and group.args.own)
+    end)
+
     it("sets a school's colour and repaints", function()
         local client = NewClient({ client = "forever" })
         local bar = client:Cast("player", "Fireball", FIREBALL)
-        local tab = page(client).args.colors
-        call(tab, "set", "fire", 0.1, 0.2, 0.3)
-        assert.same({ 0.1, 0.2, 0.3 }, { call(tab, "get", "fire") })
+        local fire = schools(client).args.fire
+        fire.set({ "fire" }, 0.1, 0.2, 0.3)
+        assert.same({ 0.1, 0.2, 0.3 }, { fire.get({ "fire" }) })
         assert.same({ 0.1, 0.2, 0.3, 1 }, bar.fill.color)
     end)
 
     it("puts every colour back", function()
         local client = NewClient({ client = "forever" })
-        local tab = page(client).args.colors
-        local fire = { call(tab, "get", "fire") }
-        call(tab, "set", "fire", 0.1, 0.2, 0.3)
-        tab.args.reset.func()
-        assert.same(fire, { call(tab, "get", "fire") })
+        local group = schools(client)
+        local fire = { group.args.fire.get({ "fire" }) }
+        group.args.fire.set({ "fire" }, 0.1, 0.2, 0.3)
+        group.args.reset.func()
+        assert.same(fire, { group.args.fire.get({ "fire" }) })
+    end)
+end)
+
+describe("the shared colours", function()
+    it("follow a colour changed in another addon with LibOldSchool, and repaint", function()
+        local client = NewClient({ client = "forever" })
+        local bar = client:Cast("player", "Fireball", FIREBALL)
+        local theirs = {}
+        local other = LibStub("LibOldSchool-1.0"):New({
+            saved = function()
+                return theirs
+            end,
+        })
+        other:Set("fire", 0.2, 0.4, 0.6)
+        assert.same({ 0.2, 0.4, 0.6, 1 }, bar.fill.color)
+    end)
+
+    it("are kept account-wide, in the plugin's own saved variables", function()
+        local client = NewClient({ client = "forever" })
+        page(client).args.colors.args.schools.args.frost.set({ "frost" }, 0.1, 0.1, 0.9)
+        assert.same({ 0.1, 0.1, 0.9 }, ElvUI_SchoolCastbarDB.schools.shared.colors.frost)
+        local later = NewClient({ client = "forever", saved = ElvUI_SchoolCastbarDB })
+        assert.same({ 0.1, 0.1, 0.9 }, later.ns.schools:Get("frost"))
+    end)
+
+    it("start from the colours the ElvUI profile had before, the first time", function()
+        local client = NewClient({ client = "forever", profileColors = { fire = { r = 1, g = 0, b = 0 } } })
+        assert.same({ 1, 0, 0 }, client.ns.schools:Get("fire"))
+        -- The others keep their colours.
+        assert.same({ 0.4, 0.8, 1 }, client.ns.schools:Get("frost"))
+    end)
+
+    it("fill in what the profile left out: ElvUI keeps only what differs from the defaults", function()
+        -- Only Fire's red was changed; green and blue were the defaults, so ElvUI saved red alone.
+        local client = NewClient({ client = "forever", profileColors = { fire = { r = 0.9 } } })
+        assert.same({ 0.9, 0.5, 0 }, client.ns.schools:Get("fire"))
+        local bar = client:Cast("player", "Fireball", FIREBALL)
+        assert.same({ 0.9, 0.5, 0, 1 }, bar.fill.color)
     end)
 end)
 
